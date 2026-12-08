@@ -1,8 +1,8 @@
 {
-  "cycle": "2026-11",
-  "preflight_mailed": "2026-11-02",
-  "cycle_day": 1,
-  "data_week_end": "2026-11-01",
+  "cycle": "2026-12",
+  "preflight_mailed": "2026-12-08",
+  "cycle_day": 2,
+  "data_week_end": "2026-12-06",
   "cadences": [
     "monthly"
   ]
